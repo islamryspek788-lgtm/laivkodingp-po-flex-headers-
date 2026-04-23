@@ -1,0 +1,195 @@
+.body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+header {
+  background-color: #fff;
+  margin-bottom: 22px;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 6px solid #EEF0F3;
+ height: 65px;
+ box-sizing: border-box;
+ 
+
+  
+
+}
+
+.header-block {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+
+
+
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #DFDFDF;
+  padding: 2px;
+  border-radius: 8px;
+  width: 352px;
+  height: 41px;
+  box-sizing: border-box;
+
+
+  
+
+
+
+}
+
+
+
+
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 200px;
+  
+  
+  
+  
+}
+
+
+.nav {
+  align-items: center;
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  color: black;
+  text-decoration: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  
+  
+}
+
+
+.btn {
+  padding: 10px 25px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 50px; 
+  cursor: pointer;
+}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #DFDFDF;
+  padding: 12px;
+
+
+
+}
+
+
+
+
+ .search input {
+  border: none;
+  outline: none;
+  width: 500px;
+  
+  }
+  
+
+
+  
+  
+
+.btn bit-secondary {
+  display: flex;
+  align-items: center;
+  padding: 10px 25px;
+  border-radius: 10px; 
+  border: none;
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+
+
+}
+
+.block {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+
+
+
+}
+
+.black-button {
+  background-color: black;
+  color: #FFFFFF;
+ border-radius: 10px; 
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  
+  cursor: pointer;
+  
+  
+  cursor: pointer;
+
+}
+
+
+.blue-button {
+  background-color: #5C53E9;
+  color: #FFFFFF;
+  border-radius: 6px;
+
+
+
+}
+
+
+.search-box1 {
+  display: flex;
+  align-items: center;
+  border: 1px solid #DFDFDF;
+  padding: 6px;
+  gap: 8px;
+  border-radius: 15px;
+  
+
+
+
+}
+
+
+
+
+
+.search-box1 input {
+  border: none;
+  outline: none;
+  width: 500px;
+  
+  
+  
+  
+}
